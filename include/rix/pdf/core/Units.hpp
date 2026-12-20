@@ -17,7 +17,7 @@
 #ifndef RIXCPP_PDF_INCLUDE_RIX_PDF_CORE_UNITS_HPP_INCLUDED
 #define RIXCPP_PDF_INCLUDE_RIX_PDF_CORE_UNITS_HPP_INCLUDED
 
-namespace rixlib::pdf
+namespace rix::pdf
 {
   /**
    * @brief PDF point value.
@@ -135,6 +135,6 @@ namespace rixlib::pdf
   {
     return value < 0.0F ? 0.0F : value;
   }
-} // namespace rixlib::pdf
+} // namespace rix::pdf
 
 #endif // RIXCPP_PDF_INCLUDE_RIX_PDF_CORE_UNITS_HPP_INCLUDED

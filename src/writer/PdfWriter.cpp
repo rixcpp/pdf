@@ -25,7 +25,7 @@
 #include <utility>
 #include <vector>
 
-namespace rixlib::pdf::writer
+namespace rix::pdf::writer
 {
   namespace
   {
@@ -229,4 +229,4 @@ namespace rixlib::pdf::writer
 
     return PdfStatus::success();
   }
-} // namespace rixlib::pdf::writer
+} // namespace rix::pdf::writer

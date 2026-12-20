@@ -19,7 +19,7 @@
 
 #include <cstdint>
 
-namespace rixlib::pdf
+namespace rix::pdf
 {
   /**
    * @brief RGB color value.
@@ -263,6 +263,6 @@ namespace rixlib::pdf
     return !(left == right);
   }
 
-} // namespace rixlib::pdf
+} // namespace rix::pdf
 
 #endif // RIXCPP_PDF_INCLUDE_RIX_PDF_CORE_COLOR_HPP_INCLUDED

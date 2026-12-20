@@ -16,7 +16,7 @@
 
 #include <rix/pdf/Version.hpp>
 
-namespace rixlib::pdf
+namespace rix::pdf
 {
   namespace
   {
@@ -51,4 +51,4 @@ namespace rixlib::pdf
            (VERSION_MINOR * 100) +
            VERSION_PATCH;
   }
-} // namespace rixlib::pdf
+} // namespace rix::pdf

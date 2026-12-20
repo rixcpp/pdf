@@ -18,7 +18,7 @@
 
 int main()
 {
-  auto pdf = rixlib::pdf::module();
+  auto pdf = rix::pdf::module();
 
   auto doc = pdf.document();
 
@@ -43,7 +43,7 @@ int main()
       page.content_width(),
       "rix/pdf is a small PDF generation library for Rix and Vix.cpp applications. "
       "It keeps common PDF workflows simple while the writer internals stay hidden.",
-      rixlib::pdf::Align::Left);
+      rix::pdf::Align::Left);
 
   y -= 20.0F;
 
@@ -52,11 +52,11 @@ int main()
       y,
       page.content_width(),
       "This paragraph is centered to show text alignment.",
-      rixlib::pdf::Align::Center,
-      rixlib::pdf::TextStyle{
-          rixlib::pdf::Font::Helvetica,
+      rix::pdf::Align::Center,
+      rix::pdf::TextStyle{
+          rix::pdf::Font::Helvetica,
           12.0F,
-          rixlib::pdf::Color::blue_color()});
+          rix::pdf::Color::blue_color()});
 
   auto saved = pdf.save(doc, "text.pdf");
 

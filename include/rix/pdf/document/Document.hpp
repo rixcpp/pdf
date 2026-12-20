@@ -25,7 +25,7 @@
 #include <cstddef>
 #include <vector>
 
-namespace rixlib::pdf
+namespace rix::pdf
 {
   /**
    * @brief PDF document model.
@@ -223,6 +223,6 @@ namespace rixlib::pdf
     std::vector<Page> pages_;
     Metadata metadata_;
   };
-} // namespace rixlib::pdf
+} // namespace rix::pdf
 
 #endif // RIXCPP_PDF_INCLUDE_RIX_PDF_DOCUMENT_DOCUMENT_HPP_INCLUDED

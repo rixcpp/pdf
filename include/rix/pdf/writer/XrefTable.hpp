@@ -21,7 +21,7 @@
 #include <string>
 #include <vector>
 
-namespace rixlib::pdf::writer
+namespace rix::pdf::writer
 {
   /**
    * @brief PDF cross-reference table writer.
@@ -54,6 +54,6 @@ namespace rixlib::pdf::writer
   private:
     const std::vector<std::size_t> &offsets_;
   };
-} // namespace rixlib::pdf::writer
+} // namespace rix::pdf::writer
 
 #endif // RIXCPP_PDF_INCLUDE_RIX_PDF_WRITER_XREFTABLE_HPP_INCLUDED

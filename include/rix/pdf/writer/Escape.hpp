@@ -20,7 +20,7 @@
 #include <string>
 #include <string_view>
 
-namespace rixlib::pdf::writer
+namespace rix::pdf::writer
 {
   /**
    * @brief Escape a string for a PDF literal string.
@@ -65,6 +65,6 @@ namespace rixlib::pdf::writer
    */
   [[nodiscard]] std::string name(std::string_view value);
 
-} // namespace rixlib::pdf::writer
+} // namespace rix::pdf::writer
 
 #endif // RIXCPP_PDF_INCLUDE_RIX_PDF_WRITER_ESCAPE_HPP_INCLUDED

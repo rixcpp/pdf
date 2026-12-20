@@ -18,7 +18,7 @@
 
 int main()
 {
-  auto pdf = rixlib::pdf::module();
+  auto pdf = rix::pdf::module();
 
   auto doc = pdf.document();
 
@@ -36,7 +36,7 @@ int main()
 
   y -= 20.0F;
 
-  rixlib::pdf::Table table;
+  rix::pdf::Table table;
 
   table.set_column_widths({160.0F,
                            160.0F,

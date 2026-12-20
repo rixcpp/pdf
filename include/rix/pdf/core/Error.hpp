@@ -20,7 +20,7 @@
 #include <string>
 #include <string_view>
 
-namespace rixlib::pdf
+namespace rix::pdf
 {
   /**
    * @brief Stable PDF error codes.
@@ -141,6 +141,6 @@ namespace rixlib::pdf
       PdfErrorCode code,
       std::string message);
 
-} // namespace rixlib::pdf
+} // namespace rix::pdf
 
 #endif // RIXCPP_PDF_INCLUDE_RIX_PDF_CORE_ERROR_HPP_INCLUDED

@@ -1,0 +1,233 @@
+format = 1
+
+[project]
+name = "rix_pdf"
+cxx-standard = "c++20"
+
+[[targets]]
+name = "rix_pdf"
+kind = "static"
+sources = [
+  "src/core/Color.cpp",
+  "src/core/Error.cpp",
+  "src/core/Font.cpp",
+  "src/core/Margins.cpp",
+  "src/core/PageSize.cpp",
+
+  "src/document/Document.cpp",
+  "src/document/Image.cpp",
+  "src/document/Metadata.cpp",
+  "src/document/Page.cpp",
+  "src/document/Table.cpp",
+
+  "src/writer/Escape.cpp",
+  "src/writer/FloatFormat.cpp",
+  "src/writer/FontMetrics.cpp",
+  "src/writer/FontRegistry.cpp",
+  "src/writer/ImageRegistry.cpp",
+  "src/writer/ObjectWriter.cpp",
+  "src/writer/PdfWriter.cpp",
+  "src/writer/XrefTable.cpp",
+
+  "src/PdfModule.cpp",
+  "src/Version.cpp"
+]
+
+[targets.includes]
+public = ["include"]
+
+[[targets]]
+name = "rix_pdf_01_basic"
+kind = "executable"
+sources = ["examples/01_basic.cpp"]
+
+[targets.uses]
+private = ["rix_pdf"]
+
+[[targets]]
+name = "rix_pdf_02_text"
+kind = "executable"
+sources = ["examples/02_text.cpp"]
+
+[targets.uses]
+private = ["rix_pdf"]
+
+[[targets]]
+name = "rix_pdf_03_table"
+kind = "executable"
+sources = ["examples/03_table.cpp"]
+
+[targets.uses]
+private = ["rix_pdf"]
+
+[[targets]]
+name = "rix_pdf_04_drawing"
+kind = "executable"
+sources = ["examples/04_drawing.cpp"]
+
+[targets.uses]
+private = ["rix_pdf"]
+
+[[targets]]
+name = "rix_pdf_05_metadata"
+kind = "executable"
+sources = ["examples/05_metadata.cpp"]
+
+[targets.uses]
+private = ["rix_pdf"]
+
+[[targets]]
+name = "ColorTests"
+kind = "executable"
+sources = ["tests/ColorTests.cpp"]
+
+[targets.uses]
+private = ["rix_pdf"]
+
+[[tests]]
+name = "ColorTests"
+target = "ColorTests"
+
+[[targets]]
+name = "DocumentTests"
+kind = "executable"
+sources = ["tests/DocumentTests.cpp"]
+
+[targets.uses]
+private = ["rix_pdf"]
+
+[[tests]]
+name = "DocumentTests"
+target = "DocumentTests"
+
+[[targets]]
+name = "EscapeTests"
+kind = "executable"
+sources = ["tests/EscapeTests.cpp"]
+
+[targets.uses]
+private = ["rix_pdf"]
+
+[[tests]]
+name = "EscapeTests"
+target = "EscapeTests"
+
+[[targets]]
+name = "FloatFormatTests"
+kind = "executable"
+sources = ["tests/FloatFormatTests.cpp"]
+
+[targets.uses]
+private = ["rix_pdf"]
+
+[[tests]]
+name = "FloatFormatTests"
+target = "FloatFormatTests"
+
+[[targets]]
+name = "FontMetricsTests"
+kind = "executable"
+sources = ["tests/FontMetricsTests.cpp"]
+
+[targets.uses]
+private = ["rix_pdf"]
+
+[[tests]]
+name = "FontMetricsTests"
+target = "FontMetricsTests"
+
+[[targets]]
+name = "ImageTests"
+kind = "executable"
+sources = ["tests/ImageTests.cpp"]
+
+[targets.uses]
+private = ["rix_pdf"]
+
+[[tests]]
+name = "ImageTests"
+target = "ImageTests"
+
+[[targets]]
+name = "MetadataTests"
+kind = "executable"
+sources = ["tests/MetadataTests.cpp"]
+
+[targets.uses]
+private = ["rix_pdf"]
+
+[[tests]]
+name = "MetadataTests"
+target = "MetadataTests"
+
+[[targets]]
+name = "PageSizeTests"
+kind = "executable"
+sources = ["tests/PageSizeTests.cpp"]
+
+[targets.uses]
+private = ["rix_pdf"]
+
+[[tests]]
+name = "PageSizeTests"
+target = "PageSizeTests"
+
+[[targets]]
+name = "PageTests"
+kind = "executable"
+sources = ["tests/PageTests.cpp"]
+
+[targets.uses]
+private = ["rix_pdf"]
+
+[[tests]]
+name = "PageTests"
+target = "PageTests"
+
+[[targets]]
+name = "PdfCoreTests"
+kind = "executable"
+sources = ["tests/PdfCoreTests.cpp"]
+
+[targets.uses]
+private = ["rix_pdf"]
+
+[[tests]]
+name = "PdfCoreTests"
+target = "PdfCoreTests"
+
+[[targets]]
+name = "PdfErrorTests"
+kind = "executable"
+sources = ["tests/PdfErrorTests.cpp"]
+
+[targets.uses]
+private = ["rix_pdf"]
+
+[[tests]]
+name = "PdfErrorTests"
+target = "PdfErrorTests"
+
+[[targets]]
+name = "PdfModuleTests"
+kind = "executable"
+sources = ["tests/PdfModuleTests.cpp"]
+
+[targets.uses]
+private = ["rix_pdf"]
+
+[[tests]]
+name = "PdfModuleTests"
+target = "PdfModuleTests"
+
+[[targets]]
+name = "PdfWriterTests"
+kind = "executable"
+sources = ["tests/PdfWriterTests.cpp"]
+
+[targets.uses]
+private = ["rix_pdf"]
+
+[[tests]]
+name = "PdfWriterTests"
+target = "PdfWriterTests"

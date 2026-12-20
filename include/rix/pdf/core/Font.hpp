@@ -20,7 +20,7 @@
 #include <cstdint>
 #include <string_view>
 
-namespace rixlib::pdf
+namespace rix::pdf
 {
   /**
    * @brief Standard PDF font family.
@@ -150,6 +150,6 @@ namespace rixlib::pdf
    */
   [[nodiscard]] bool is_standard_font(Font font) noexcept;
 
-} // namespace rixlib::pdf
+} // namespace rix::pdf
 
 #endif // RIXCPP_PDF_INCLUDE_RIX_PDF_CORE_FONT_HPP_INCLUDED

@@ -29,8 +29,8 @@ namespace
 
 int main()
 {
-  using namespace rixlib::pdf;
-  using namespace rixlib::pdf::writer;
+  using namespace rix::pdf;
+  using namespace rix::pdf::writer;
 
   assert(character_width(Font::Helvetica, 'A') == 667);
   assert(character_width(Font::HelveticaBold, 'A') == 722);

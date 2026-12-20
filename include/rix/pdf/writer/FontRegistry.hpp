@@ -23,7 +23,7 @@
 #include <map>
 #include <vector>
 
-namespace rixlib::pdf::writer
+namespace rix::pdf::writer
 {
   /**
    * @brief Registry for fonts used by a PDF document.
@@ -117,6 +117,6 @@ namespace rixlib::pdf::writer
     std::vector<Font> fonts_;
     std::map<Font, int> object_ids_;
   };
-} // namespace rixlib::pdf::writer
+} // namespace rix::pdf::writer
 
 #endif // RIXCPP_PDF_INCLUDE_RIX_PDF_WRITER_FONTREGISTRY_HPP_INCLUDED

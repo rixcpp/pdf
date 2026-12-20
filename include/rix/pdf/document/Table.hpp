@@ -28,7 +28,7 @@
 #include <string_view>
 #include <vector>
 
-namespace rixlib::pdf
+namespace rix::pdf
 {
   /**
    * @brief A single table cell.
@@ -445,6 +445,6 @@ namespace rixlib::pdf
     std::vector<TableRow> rows_;
     TableStyle style_;
   };
-} // namespace rixlib::pdf
+} // namespace rix::pdf
 
 #endif // RIXCPP_PDF_INCLUDE_RIX_PDF_DOCUMENT_TABLE_HPP_INCLUDED

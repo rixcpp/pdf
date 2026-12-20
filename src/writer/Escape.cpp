@@ -20,7 +20,7 @@
 #include <iomanip>
 #include <sstream>
 
-namespace rixlib::pdf::writer
+namespace rix::pdf::writer
 {
   namespace
   {
@@ -152,4 +152,4 @@ namespace rixlib::pdf::writer
 
     return out;
   }
-} // namespace rixlib::pdf::writer
+} // namespace rix::pdf::writer

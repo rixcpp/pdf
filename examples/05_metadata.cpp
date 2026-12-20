@@ -18,7 +18,7 @@
 
 int main()
 {
-  auto pdf = rixlib::pdf::module();
+  auto pdf = rix::pdf::module();
 
   auto doc = pdf.document();
 
@@ -44,7 +44,7 @@ int main()
       y,
       page.content_width(),
       "This PDF includes title, author, subject, creator, and keyword metadata.",
-      rixlib::pdf::Align::Left);
+      rix::pdf::Align::Left);
 
   auto saved = pdf.save(doc, "metadata.pdf");
 

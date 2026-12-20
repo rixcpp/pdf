@@ -19,7 +19,7 @@
 #include <iomanip>
 #include <sstream>
 
-namespace rixlib::pdf::writer
+namespace rix::pdf::writer
 {
   XrefTable::XrefTable(const std::vector<std::size_t> &offsets)
       : offsets_(offsets)
@@ -72,4 +72,4 @@ namespace rixlib::pdf::writer
     output += "\n";
     output += "%%EOF\n";
   }
-} // namespace rixlib::pdf::writer
+} // namespace rix::pdf::writer

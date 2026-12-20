@@ -20,7 +20,7 @@
 
 int main()
 {
-  using namespace rixlib::pdf::writer;
+  using namespace rix::pdf::writer;
 
   assert(escape_literal_string("Hello") == "Hello");
   assert(escape_literal_string("(Hello)") == "\\(Hello\\)");

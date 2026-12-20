@@ -27,7 +27,7 @@
 #include <cstddef>
 #include <string>
 
-namespace rixlib::pdf::writer
+namespace rix::pdf::writer
 {
   /**
    * @brief Low-level PDF object writer.
@@ -139,6 +139,6 @@ namespace rixlib::pdf::writer
     std::string &output_;
     std::vector<std::size_t> &offsets_;
   };
-} // namespace rixlib::pdf::writer
+} // namespace rix::pdf::writer
 
 #endif // RIXCPP_PDF_INCLUDE_RIX_PDF_WRITER_OBJECTWRITER_HPP_INCLUDED

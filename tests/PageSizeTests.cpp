@@ -30,7 +30,7 @@ namespace
 
 int main()
 {
-  using namespace rixlib::pdf;
+  using namespace rix::pdf;
 
   PageSize default_size;
 

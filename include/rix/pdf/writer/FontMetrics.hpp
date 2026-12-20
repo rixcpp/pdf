@@ -24,7 +24,7 @@
 #include <string>
 #include <vector>
 
-namespace rixlib::pdf::writer
+namespace rix::pdf::writer
 {
   /**
    * @brief A wrapped text line.
@@ -82,6 +82,6 @@ namespace rixlib::pdf::writer
       Point size,
       Point max_width);
 
-} // namespace rixlib::pdf::writer
+} // namespace rix::pdf::writer
 
 #endif // RIXCPP_PDF_INCLUDE_RIX_PDF_WRITER_FONTMETRICS_HPP_INCLUDED

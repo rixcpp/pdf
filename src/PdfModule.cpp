@@ -18,7 +18,7 @@
 
 #include <utility>
 
-namespace rixlib::pdf
+namespace rix::pdf
 {
   PdfError PdfErrorModule::none() const
   {
@@ -37,13 +37,13 @@ namespace rixlib::pdf
   std::string_view PdfErrorModule::to_string(
       PdfErrorCode code) const noexcept
   {
-    return rixlib::pdf::to_string(code);
+    return rix::pdf::to_string(code);
   }
 
   std::string_view PdfErrorModule::to_string(
       const PdfError &error) const noexcept
   {
-    return rixlib::pdf::to_string(error.code());
+    return rix::pdf::to_string(error.code());
   }
 
   bool PdfErrorModule::ok(const PdfError &error) const noexcept
@@ -160,26 +160,26 @@ namespace rixlib::pdf
 
   std::string PdfModule::version() const
   {
-    return rixlib::pdf::version();
+    return rix::pdf::version();
   }
 
   int PdfModule::version_major() const noexcept
   {
-    return rixlib::pdf::version_major();
+    return rix::pdf::version_major();
   }
 
   int PdfModule::version_minor() const noexcept
   {
-    return rixlib::pdf::version_minor();
+    return rix::pdf::version_minor();
   }
 
   int PdfModule::version_patch() const noexcept
   {
-    return rixlib::pdf::version_patch();
+    return rix::pdf::version_patch();
   }
 
   int PdfModule::version_number() const noexcept
   {
-    return rixlib::pdf::version_number();
+    return rix::pdf::version_number();
   }
-} // namespace rixlib::pdf
+} // namespace rix::pdf

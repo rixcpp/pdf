@@ -36,7 +36,7 @@ namespace
 
 int main()
 {
-  using namespace rixlib::pdf;
+  using namespace rix::pdf;
 
   assert(version() == "0.1.0");
   assert(version_major() == 0);

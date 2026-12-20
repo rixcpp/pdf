@@ -23,7 +23,7 @@
 #include <string>
 #include <string_view>
 
-namespace rixlib::pdf::writer
+namespace rix::pdf::writer
 {
   /**
    * @brief PDF document serializer.
@@ -63,6 +63,6 @@ namespace rixlib::pdf::writer
         const Document &document,
         std::string_view path) const;
   };
-} // namespace rixlib::pdf::writer
+} // namespace rix::pdf::writer
 
 #endif // RIXCPP_PDF_INCLUDE_RIX_PDF_WRITER_PDFWRITER_HPP_INCLUDED

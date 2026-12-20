@@ -17,7 +17,7 @@
 #include <rix/pdf/core/Error.hpp>
 #include <utility>
 
-namespace rixlib::pdf
+namespace rix::pdf
 {
   PdfError::PdfError(PdfErrorCode code, std::string message)
       : code_(code),
@@ -104,4 +104,4 @@ namespace rixlib::pdf
   {
     return PdfError{code, std::move(message)};
   }
-} // namespace rixlib::pdf
+} // namespace rix::pdf

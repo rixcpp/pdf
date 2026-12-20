@@ -47,7 +47,7 @@
 #include <rix/pdf/writer/PdfWriter.hpp>
 #include <rix/pdf/writer/XrefTable.hpp>
 
-namespace rixlib::pdf
+namespace rix::pdf
 {
   /**
    * @brief Return the public PDF module facade.
@@ -61,6 +61,6 @@ namespace rixlib::pdf
   {
     return PdfModule{};
   }
-} // namespace rixlib::pdf
+} // namespace rix::pdf
 
 #endif // RIXCPP_PDF_INCLUDE_RIX_PDF_HPP_INCLUDED

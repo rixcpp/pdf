@@ -21,7 +21,7 @@
 
 #include <string>
 
-namespace rixlib::pdf::writer
+namespace rix::pdf::writer
 {
   /**
    * @brief Format a floating-point value for PDF content streams.
@@ -41,6 +41,6 @@ namespace rixlib::pdf::writer
    */
   [[nodiscard]] std::string format_point(Point value);
 
-} // namespace rixlib::pdf::writer
+} // namespace rix::pdf::writer
 
 #endif // RIXCPP_PDF_INCLUDE_RIX_PDF_WRITER_FLOATFORMAT_HPP_INCLUDED

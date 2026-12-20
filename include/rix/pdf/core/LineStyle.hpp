@@ -20,7 +20,7 @@
 #include <cstdint>
 #include <string_view>
 
-namespace rixlib::pdf
+namespace rix::pdf
 {
   /**
    * @brief Stroke pattern used when drawing lines and borders.
@@ -85,6 +85,6 @@ namespace rixlib::pdf
   {
     return style == LineStyle::Dotted;
   }
-} // namespace rixlib::pdf
+} // namespace rix::pdf
 
 #endif // RIXCPP_PDF_INCLUDE_RIX_PDF_CORE_LINESTYLE_HPP_INCLUDED

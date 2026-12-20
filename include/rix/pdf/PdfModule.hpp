@@ -28,7 +28,7 @@
 #include <string_view>
 #include <vector>
 
-namespace rixlib::pdf
+namespace rix::pdf
 {
   /**
    * @brief PDF error helpers exposed through rix.pdf.error.
@@ -270,6 +270,6 @@ namespace rixlib::pdf
      */
     [[nodiscard]] int version_number() const noexcept;
   };
-} // namespace rixlib::pdf
+} // namespace rix::pdf
 
 #endif // RIXCPP_PDF_INCLUDE_RIX_PDF_PDFMODULE_HPP_INCLUDED

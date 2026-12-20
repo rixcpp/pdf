@@ -21,7 +21,7 @@
 #include <rix/pdf/core/LineStyle.hpp>
 #include <rix/pdf/core/Units.hpp>
 
-namespace rixlib::pdf
+namespace rix::pdf
 {
   /**
    * @brief Border rendering style.
@@ -395,6 +395,6 @@ namespace rixlib::pdf
   {
     return !(left == right);
   }
-} // namespace rixlib::pdf
+} // namespace rix::pdf
 
 #endif // RIXCPP_PDF_INCLUDE_RIX_PDF_DOCUMENT_BORDERSTYLE_HPP_INCLUDED

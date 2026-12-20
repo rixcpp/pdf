@@ -18,7 +18,7 @@
 
 int main()
 {
-  auto pdf = rixlib::pdf::module();
+  auto pdf = rix::pdf::module();
 
   auto doc = pdf.document();
 
@@ -42,7 +42,7 @@ int main()
       page.x_right(),
       y,
       1.5F,
-      rixlib::pdf::Color::blue_color());
+      rix::pdf::Color::blue_color());
 
   y -= 70.0F;
 
@@ -52,22 +52,22 @@ int main()
       140.0F,
       50.0F,
       1.0F,
-      rixlib::pdf::Color::black());
+      rix::pdf::Color::black());
 
   page.fill_rect(
       page.x_left() + 170.0F,
       y,
       140.0F,
       50.0F,
-      rixlib::pdf::Color::light_gray());
+      rix::pdf::Color::light_gray());
 
   page.fill_stroke_rect(
       page.x_left() + 340.0F,
       y,
       140.0F,
       50.0F,
-      rixlib::pdf::Color::white(),
-      rixlib::pdf::Color::black(),
+      rix::pdf::Color::white(),
+      rix::pdf::Color::black(),
       1.0F);
 
   y -= 100.0F;
@@ -77,7 +77,7 @@ int main()
       y,
       35.0F,
       1.0F,
-      rixlib::pdf::Color::red_color(),
+      rix::pdf::Color::red_color(),
       false);
 
   page.circle(
@@ -85,7 +85,7 @@ int main()
       y,
       35.0F,
       1.0F,
-      rixlib::pdf::Color::green_color(),
+      rix::pdf::Color::green_color(),
       true);
 
   page.circle(
@@ -93,7 +93,7 @@ int main()
       y,
       35.0F,
       1.0F,
-      rixlib::pdf::Color::blue_color(),
+      rix::pdf::Color::blue_color(),
       false);
 
   y -= 80.0F;
@@ -103,7 +103,7 @@ int main()
       -1.0F,
       -1.0F,
       0.5F,
-      rixlib::pdf::Color::gray());
+      rix::pdf::Color::gray());
 
   page.text(
       page.x_left(),

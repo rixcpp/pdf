@@ -18,7 +18,7 @@
 
 #include <algorithm>
 
-namespace rixlib::pdf::writer
+namespace rix::pdf::writer
 {
   void ImageRegistry::add(const Image *image)
   {
@@ -102,4 +102,4 @@ namespace rixlib::pdf::writer
   {
     return images_;
   }
-} // namespace rixlib::pdf::writer
+} // namespace rix::pdf::writer

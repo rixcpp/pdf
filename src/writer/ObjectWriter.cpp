@@ -18,7 +18,7 @@
 #include <rix/pdf/writer/Escape.hpp>
 #include <rix/pdf/writer/FloatFormat.hpp>
 
-namespace rixlib::pdf::writer
+namespace rix::pdf::writer
 {
   ObjectWriter::ObjectWriter(
       std::string &output,
@@ -254,4 +254,4 @@ namespace rixlib::pdf::writer
       offsets_[static_cast<std::size_t>(object_id)] = output_.size();
     }
   }
-} // namespace rixlib::pdf::writer
+} // namespace rix::pdf::writer

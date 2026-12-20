@@ -20,7 +20,7 @@
 #include <string>
 #include <string_view>
 
-namespace rixlib::pdf
+namespace rix::pdf
 {
   /**
    * @brief PDF document metadata.
@@ -133,6 +133,6 @@ namespace rixlib::pdf
     std::string creator_;
     std::string keywords_;
   };
-} // namespace rixlib::pdf
+} // namespace rix::pdf
 
 #endif // RIXCPP_PDF_INCLUDE_RIX_PDF_DOCUMENT_METADATA_HPP_INCLUDED

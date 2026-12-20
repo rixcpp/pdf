@@ -19,7 +19,7 @@
 
 #include <string>
 
-namespace rixlib::pdf
+namespace rix::pdf
 {
   /**
    * @brief Return the rix/pdf package version string.
@@ -61,6 +61,6 @@ namespace rixlib::pdf
    * @return Encoded version number.
    */
   [[nodiscard]] int version_number() noexcept;
-} // namespace rixlib::pdf
+} // namespace rix::pdf
 
 #endif // RIXCPP_PDF_INCLUDE_RIX_PDF_VERSION_HPP_INCLUDED

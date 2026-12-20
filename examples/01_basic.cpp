@@ -18,7 +18,7 @@
 
 int main()
 {
-  auto pdf = rixlib::pdf::module();
+  auto pdf = rix::pdf::module();
 
   auto doc = pdf.document();
 

@@ -21,7 +21,7 @@
 #include <string>
 #include <utility>
 
-namespace rixlib::pdf
+namespace rix::pdf
 {
   namespace
   {
@@ -330,4 +330,4 @@ namespace rixlib::pdf
 
     return "DeviceRGB";
   }
-} // namespace rixlib::pdf
+} // namespace rix::pdf

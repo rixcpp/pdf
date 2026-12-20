@@ -16,7 +16,7 @@
 
 #include <rix/pdf/core/Font.hpp>
 
-namespace rixlib::pdf
+namespace rix::pdf
 {
   Font make_font(FontFamily family, FontStyle style) noexcept
   {
@@ -223,4 +223,4 @@ namespace rixlib::pdf
   {
     return true;
   }
-} // namespace rixlib::pdf
+} // namespace rix::pdf

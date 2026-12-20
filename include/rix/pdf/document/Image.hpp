@@ -26,7 +26,7 @@
 #include <string_view>
 #include <vector>
 
-namespace rixlib::pdf
+namespace rix::pdf
 {
   /**
    * @brief Supported image format.
@@ -209,6 +209,6 @@ namespace rixlib::pdf
   [[nodiscard]] std::string_view pdf_color_space_name(
       ImageColorSpace color_space) noexcept;
 
-} // namespace rixlib::pdf
+} // namespace rix::pdf
 
 #endif // RIXCPP_PDF_INCLUDE_RIX_PDF_DOCUMENT_IMAGE_HPP_INCLUDED

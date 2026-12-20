@@ -18,7 +18,7 @@
 
 #include <utility>
 
-namespace rixlib::pdf
+namespace rix::pdf
 {
   Metadata::Metadata()
       : creator_("rix/pdf")
@@ -96,4 +96,4 @@ namespace rixlib::pdf
            subject_.empty() &&
            keywords_.empty();
   }
-} // namespace rixlib::pdf
+} // namespace rix::pdf

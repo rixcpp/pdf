@@ -32,7 +32,7 @@
 #include <string_view>
 #include <vector>
 
-namespace rixlib::pdf
+namespace rix::pdf
 {
   /**
    * @brief A single PDF page.
@@ -369,6 +369,6 @@ namespace rixlib::pdf
     std::vector<Font> fonts_;
     std::vector<const Image *> images_;
   };
-} // namespace rixlib::pdf
+} // namespace rix::pdf
 
 #endif // RIXCPP_PDF_INCLUDE_RIX_PDF_DOCUMENT_PAGE_HPP_INCLUDED

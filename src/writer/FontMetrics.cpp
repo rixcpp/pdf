@@ -20,7 +20,7 @@
 #include <array>
 #include <string>
 
-namespace rixlib::pdf::writer
+namespace rix::pdf::writer
 {
   namespace
   {
@@ -228,4 +228,4 @@ namespace rixlib::pdf::writer
 
     return lines;
   }
-} // namespace rixlib::pdf::writer
+} // namespace rix::pdf::writer

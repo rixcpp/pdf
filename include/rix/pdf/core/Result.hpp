@@ -22,7 +22,7 @@
 #include <optional>
 #include <utility>
 
-namespace rixlib::pdf
+namespace rix::pdf
 {
   /**
    * @brief Result object returned by PDF operations.
@@ -247,6 +247,6 @@ namespace rixlib::pdf
     PdfError error_;
   };
 
-} // namespace rixlib::pdf
+} // namespace rix::pdf
 
 #endif // RIXCPP_PDF_INCLUDE_RIX_PDF_CORE_RESULT_HPP_INCLUDED

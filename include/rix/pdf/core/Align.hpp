@@ -20,7 +20,7 @@
 #include <cstdint>
 #include <string_view>
 
-namespace rixlib::pdf
+namespace rix::pdf
 {
   /**
    * @brief Horizontal alignment mode for text and table cells.
@@ -99,6 +99,6 @@ namespace rixlib::pdf
   {
     return align == Align::Justify;
   }
-} // namespace rixlib::pdf
+} // namespace rix::pdf
 
 #endif // RIXCPP_PDF_INCLUDE_RIX_PDF_CORE_ALIGN_HPP_INCLUDED

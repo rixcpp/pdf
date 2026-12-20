@@ -22,7 +22,7 @@
 
 int main()
 {
-  using namespace rixlib::pdf;
+  using namespace rix::pdf;
 
   PdfError ok;
 

@@ -18,7 +18,7 @@
 
 #include <algorithm>
 
-namespace rixlib::pdf::writer
+namespace rix::pdf::writer
 {
   void FontRegistry::add(Font font)
   {
@@ -97,4 +97,4 @@ namespace rixlib::pdf::writer
   {
     return fonts_;
   }
-} // namespace rixlib::pdf::writer
+} // namespace rix::pdf::writer

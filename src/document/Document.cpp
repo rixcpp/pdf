@@ -18,7 +18,7 @@
 
 #include <utility>
 
-namespace rixlib::pdf
+namespace rix::pdf
 {
   Document::Document()
       : Document(PageSize::A4(), Margins{})
@@ -151,4 +151,4 @@ namespace rixlib::pdf
     metadata_.set_keywords(std::move(value));
     return *this;
   }
-} // namespace rixlib::pdf
+} // namespace rix::pdf

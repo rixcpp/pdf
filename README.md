@@ -1,21 +1,43 @@
 # rix/pdf
 
-`rix/pdf` is the PDF generation package for Rix and Vix.cpp applications.
+A native C++20 library for PDF generation.
 
-It provides a small production-oriented C++20 PDF writer with explicit error handling, a clean document model, and a high-level public facade.
+[Website](https://rixcpp.org) ·
+[Registry](https://registry.vixcpp.com) ·
+[GitHub](https://github.com/rixcpp/pdf)
 
-The goal is simple:
+`rix/pdf` provides a lightweight PDF writer with an explicit error model,
+a structured document API, and a simple public facade.
+
+It is designed for applications that need to generate PDF documents,
+reports, invoices, tables, and other printable content directly from C++.
+
+Developed as part of the Rix ecosystem by [Softadastra](https://softadastra.com)
+and distributed through the Vix package registry.
+
+## Quick start
+
+Install the package:
+
+```bash
+vix add rixcpp/pdf
+```
+
+Generate your first PDF:
 
 ```cpp
 #include <rix/pdf.hpp>
 
 int main()
 {
-  auto pdf = rixlib::pdf::module();
+  auto pdf = rix::pdf::module();
   auto doc = pdf.document();
   auto &page = doc.add_page();
-  page.text(page.x_left(),page.y_top(), "Hello from rix/pdf");
+
+  page.text(page.x_left(), page.y_top(), "Hello from rix/pdf");
+
   auto saved = pdf.save(doc, "hello.pdf");
+
   return saved.ok() ? 0 : 1;
 }
 ```
@@ -56,8 +78,7 @@ The PDF writing complexity stays inside the writer layer.
 ## Install
 
 ```bash
-vix add @rix/pdf
-vix install
+vix add rixcpp/pdf
 ```
 
 ## Basic usage
@@ -67,7 +88,7 @@ vix install
 
 int main()
 {
-  auto pdf = rixlib::pdf::module();
+  auto pdf = rix::pdf::module();
   auto doc = pdf.document();
   auto &page = doc.add_page();
 
@@ -87,13 +108,13 @@ int main()
 Most operations return either:
 
 ```cpp
-rixlib::pdf::PdfResult<T>
+rix::pdf::PdfResult<T>
 ```
 
 or:
 
 ```cpp
-rixlib::pdf::PdfStatus
+rix::pdf::PdfStatus
 ```
 
 Example:
@@ -114,7 +135,7 @@ The public error helpers are available through:
 
 ```cpp
 pdf.error.to_string(error)
-pdf.error.is(error, rixlib::pdf::PdfErrorCode::InvalidInput)
+pdf.error.is(error, rix::pdf::PdfErrorCode::InvalidInput)
 ```
 
 ## Text example
@@ -124,7 +145,7 @@ pdf.error.is(error, rixlib::pdf::PdfErrorCode::InvalidInput)
 
 int main()
 {
-  auto pdf = rixlib::pdf::module();
+  auto pdf = rix::pdf::module();
   auto doc = pdf.document();
 
   doc.set_title("Rix PDF Text Example");
@@ -157,13 +178,13 @@ int main()
 
 int main()
 {
-  auto pdf = rixlib::pdf::module();
+  auto pdf = rix::pdf::module();
   auto doc = pdf.document();
   auto &page = doc.add_page();
   auto y = page.heading(page.x_left(),page.y_top(),"Project table",1);
   y -= 20.0F;
 
-  rixlib::pdf::Table table;
+  rix::pdf::Table table;
 
   table.set_column_widths({
       160.0F,
@@ -208,7 +229,7 @@ int main()
 
 int main()
 {
-  auto pdf = rixlib::pdf::module();
+  auto pdf = rix::pdf::module();
   auto doc = pdf.document();
   auto &page = doc.add_page();
 
@@ -227,7 +248,7 @@ int main()
       page.x_right(),
       y,
       1.5F,
-      rixlib::pdf::Color::blue_color()
+      rix::pdf::Color::blue_color()
   );
 
   y -= 70.0F;
@@ -244,7 +265,7 @@ int main()
       y,
       140.0F,
       50.0F,
-      rixlib::pdf::Color::light_gray()
+      rix::pdf::Color::light_gray()
   );
 
   page.circle(
@@ -252,7 +273,7 @@ int main()
       y + 25.0F,
       25.0F,
       1.0F,
-      rixlib::pdf::Color::red_color()
+      rix::pdf::Color::red_color()
   );
 
   auto saved = pdf.save(doc, "drawing.pdf");
@@ -281,7 +302,7 @@ rix/pdf
 ## Public facade API
 
 ```cpp
-auto pdf = rixlib::pdf::module();
+auto pdf = rix::pdf::module();
 
 pdf.document()
 pdf.document(page_size, margins)
@@ -307,32 +328,32 @@ pdf.version()
 ## Core types
 
 ```cpp
-rixlib::pdf::Color
-rixlib::pdf::Font
-rixlib::pdf::FontFamily
-rixlib::pdf::FontStyle
-rixlib::pdf::Align
-rixlib::pdf::LineStyle
-rixlib::pdf::PageSize
-rixlib::pdf::Margins
-rixlib::pdf::PdfError
-rixlib::pdf::PdfResult<T>
-rixlib::pdf::PdfStatus
+rix::pdf::Color
+rix::pdf::Font
+rix::pdf::FontFamily
+rix::pdf::FontStyle
+rix::pdf::Align
+rix::pdf::LineStyle
+rix::pdf::PageSize
+rix::pdf::Margins
+rix::pdf::PdfError
+rix::pdf::PdfResult<T>
+rix::pdf::PdfStatus
 ```
 
 ## Document model
 
 ```cpp
-rixlib::pdf::Document
-rixlib::pdf::Page
-rixlib::pdf::Metadata
-rixlib::pdf::Image
-rixlib::pdf::Table
-rixlib::pdf::TableRow
-rixlib::pdf::TableCell
-rixlib::pdf::TableStyle
-rixlib::pdf::TextStyle
-rixlib::pdf::BorderStyle
+rix::pdf::Document
+rix::pdf::Page
+rix::pdf::Metadata
+rix::pdf::Image
+rix::pdf::Table
+rix::pdf::TableRow
+rix::pdf::TableCell
+rix::pdf::TableStyle
+rix::pdf::TextStyle
+rix::pdf::BorderStyle
 ```
 
 ## Writer layer
@@ -340,7 +361,7 @@ rixlib::pdf::BorderStyle
 The writer layer is available for advanced users, but most applications should use the facade helpers.
 
 ```cpp
-rixlib::pdf::writer::PdfWriter writer;
+rix::pdf::writer::PdfWriter writer;
 
 auto data = writer.write(doc);
 auto saved = writer.save(doc, "output.pdf");
@@ -367,7 +388,7 @@ vix run rix_pdf_05_metadata
 ## Tests
 
 ```bash
-vix tests
+vix test
 ```
 
 ## Repository layout
@@ -397,14 +418,30 @@ pdf/
 └── vix.json
 ```
 
-## Package model
+## Ecosystem
 
-```txt
-Vix        -> runtime, CLI, build workflow, registry client
-Rix        -> userland libraries and unified facade
-rix/pdf    -> PDF generation package
-```
+`rix/pdf` is part of the Rix ecosystem, a collection of native C++
+libraries developed by Softadastra for building efficient applications.
+
+- [Rix](https://rixcpp.org): Native C++ application framework and libraries.
+- [Vix.cpp](https://vixcpp.com): A C++ programming platform for native software development.
+- [Vix Registry](https://registry.vixcpp.com): Package discovery and distribution.
+- [Softadastra](https://softadastra.com): The company behind Rix and Vix.cpp.
+
+## Documentation
+
+Examples and usage instructions are currently available in this repository.
+
+Dedicated documentation will be available on the
+[Rix website](https://rixcpp.org).
+
+## Contributing
+
+Bug reports, feature requests, and contributions are welcome through
+the [GitHub repository](https://github.com/rixcpp/pdf).
 
 ## License
 
-MIT
+MIT. See [LICENSE](LICENSE) for details.
+
+Copyright (c) Softadastra.

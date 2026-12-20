@@ -19,7 +19,7 @@
 
 #include <rix/pdf/core/Units.hpp>
 
-namespace rixlib::pdf
+namespace rix::pdf
 {
   /**
    * @brief PDF page size.
@@ -283,6 +283,6 @@ namespace rixlib::pdf
     return !(left == right);
   }
 
-} // namespace rixlib::pdf
+} // namespace rix::pdf
 
 #endif // RIXCPP_PDF_INCLUDE_RIX_PDF_CORE_PAGESIZE_HPP_INCLUDED

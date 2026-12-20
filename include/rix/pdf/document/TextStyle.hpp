@@ -21,7 +21,7 @@
 #include <rix/pdf/core/Font.hpp>
 #include <rix/pdf/core/Units.hpp>
 
-namespace rixlib::pdf
+namespace rix::pdf
 {
   /**
    * @brief Text rendering style.
@@ -304,6 +304,6 @@ namespace rixlib::pdf
   {
     return !(left == right);
   }
-} // namespace rixlib::pdf
+} // namespace rix::pdf
 
 #endif // RIXCPP_PDF_INCLUDE_RIX_PDF_DOCUMENT_TEXTSTYLE_HPP_INCLUDED

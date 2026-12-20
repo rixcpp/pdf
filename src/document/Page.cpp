@@ -25,7 +25,7 @@
 #include <cmath>
 #include <string>
 
-namespace rixlib::pdf
+namespace rix::pdf
 {
   namespace
   {
@@ -718,4 +718,4 @@ namespace rixlib::pdf
 
     reset_line_style(border.line_style());
   }
-} // namespace rixlib::pdf
+} // namespace rix::pdf

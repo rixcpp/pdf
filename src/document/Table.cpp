@@ -19,7 +19,7 @@
 #include <algorithm>
 #include <utility>
 
-namespace rixlib::pdf
+namespace rix::pdf
 {
   TableCell::TableCell(std::string text)
       : text_(std::move(text))
@@ -382,4 +382,4 @@ namespace rixlib::pdf
 
     return count;
   }
-} // namespace rixlib::pdf
+} // namespace rix::pdf
